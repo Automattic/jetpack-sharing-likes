@@ -5,8 +5,8 @@
 	"license": "GPL-2.0-or-later",
 	"require": {
 		"php": ">=7.4",
-		"automattic/jetpack-assets": "^5.0.23",
-		"automattic/jetpack-connection": "^9.20.1-alpha",
+		"automattic/jetpack-assets": "^5.0.24",
+		"automattic/jetpack-connection": "^9.20.1",
 		"automattic/jetpack-status": "^7.1.2",
 		"automattic/jetpack-wp-build-polyfills": "^0.8.2"
 	},
