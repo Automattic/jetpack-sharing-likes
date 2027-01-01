@@ -12,6 +12,9 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Update package dependencies.
 
+### Fixed
+- Prevent PHP errors by limiting direct access to files.
+
 ## [0.7.1] - 2026-12-28
 ### Changed
 - Internal updates.
